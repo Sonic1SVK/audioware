@@ -3,8 +3,8 @@ use red4ext_rs::{SdkEnv, VoidPtr};
 
 pub fn attach_hooks(env: &SdkEnv) {
     event::attach_hook(env);
-    post_event::attach_hook(env);
-    post_event::oneshot::attach_hook(env);
+    // disabled for 2.51: post_event::attach_hook(env);
+    // disabled for 2.51: post_event::oneshot::attach_hook(env);
     external_event::attach_hook(env);
     parameter::global::attach_hook(env);
     parameter::attach_hook(env);
@@ -13,8 +13,8 @@ pub fn attach_hooks(env: &SdkEnv) {
 
 pub fn detach_hooks(env: &SdkEnv) {
     event::detach_hook(env);
-    post_event::detach_hook(env);
-    post_event::oneshot::detach_hook(env);
+    // disabled for 2.51: post_event::detach_hook(env);
+    // disabled for 2.51: post_event::oneshot::detach_hook(env);
     external_event::detach_hook(env);
     parameter::global::detach_hook(env);
     parameter::detach_hook(env);

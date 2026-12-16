@@ -1,3 +1,4 @@
+#![allow(dead_code, unused_variables, unused_imports)]
 #![doc(html_root_url = "https://cyb3rpsych0s1s.github.io/audioware")]
 #![doc = include_str!("../../../README.md")]
 
